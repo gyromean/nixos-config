@@ -239,5 +239,6 @@ in
     fastfetch # alternative to neofetch
     cheese
     (flakePackage "openspec")
+    (flakePackage "claude-code")
   ];
 }

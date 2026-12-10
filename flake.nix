@@ -22,6 +22,7 @@
     };
     handy.url = "github:cjpais/Handy";
     openspec.url = "github:Fission-AI/OpenSpec?ref=v2.3.0";
+    claude-code.url = "github:sadjow/claude-code-nix";
   };
 
   outputs = { self, nixpkgs, home-manager, ... }@inputs:
