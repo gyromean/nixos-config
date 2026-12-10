@@ -384,16 +384,16 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1790807958,
-        "narHash": "sha256-pNsGTB3NwJCfHrd/WnSQggn1ZG0BmJs5aciWMoZ+nJ0=",
+        "lastModified": 1796254518,
+        "narHash": "sha256-kOFu70px3KKeu3ObiZiV9HoRWLTkjHH4bsWTyWGjkDE=",
         "owner": "Fission-AI",
         "repo": "OpenSpec",
-        "rev": "94ca9c1eb15d1b49c06c988419b75c3d95f8b2b5",
+        "rev": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
         "type": "github"
       },
       "original": {
         "owner": "Fission-AI",
-        "ref": "v1.14.0",
+        "ref": "v2.3.0",
         "repo": "OpenSpec",
         "type": "github"
       }

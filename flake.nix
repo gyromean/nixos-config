@@ -21,7 +21,7 @@
       url = "github:anomalyco/opencode?ref=v2.4.1";
     };
     handy.url = "github:cjpais/Handy";
-    openspec.url = "github:Fission-AI/OpenSpec?ref=v1.14.0";
+    openspec.url = "github:Fission-AI/OpenSpec?ref=v2.3.0";
   };
 
   outputs = { self, nixpkgs, home-manager, ... }@inputs:
