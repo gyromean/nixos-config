@@ -116,6 +116,8 @@ set cursorline
 " ----- REBINDS -----
 " save
 nnoremap <C-s> :w<CR>
+" bez countu ukaze plnou cestu; explicitni count se zachova
+nnoremap <expr> <C-g> v:count == 0 ? "1\<C-g>" : "\<C-g>"
 " jednorazove vypne highlight ze search commandu
 nnoremap <leader>n :noh<Bar>silent! ScrollViewRefresh<CR>
 " paste v insert modu pres ctrl+v; `:h i_CTRL-R_CTRL-O`, ten <C-p> vypne to automaticky vim formatovani ktery to vetsinou posere, viz komentar pod dotazem zde https://vi.stackexchange.com/questions/12049/how-to-set-up-crtl-v-map-that-works-in-insert-mode (v tom komentu je to <C-r><C-p>, ale lepsi je <C-r><C-o> jak pouzivam ja)
